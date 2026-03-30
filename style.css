@@ -47,12 +47,8 @@ li {
     display: flex;
     justify-content: space-around;
     background-color: #1F2937;
-    padding-bottom: 100px;
+    padding-bottom: 150px;
     gap: 32px;
-}
-
-.hero-left {
-
 }
 
 .hero-title {
@@ -67,7 +63,11 @@ li {
 }
 
 .hero-button {
-    color: #3882f6;
+    color: #f9faf8;
+    background-color: #3882f6;
+    border: none;
+    padding: 8px 24px;
+    border-radius: 12px;
 }
 
 .hero-right {
@@ -79,4 +79,96 @@ li {
     width: 550px;
     height: 300px;
     flex-shrink: 0;
+}
+
+.content {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+}
+
+.information {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    margin-bottom: 48px;
+}
+
+.card {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    width: 200px;
+}
+
+.card-image {
+    width: 200px;
+    height: 200px;
+    border: 5px solid #3882f6;
+    border-radius: 16px;
+}
+
+.card-text {
+    font-size: 18px;
+    color: #3c4857;
+    padding: 0px 6px;
+    text-align: center;
+}
+
+.content-cards {
+    display: flex;
+    flex-flow:  row wrap;
+    justify-content: space-between;
+    gap: 64px;
+    margin-bottom: 100px;
+}
+
+.quote-box {
+    background-color: #e5e7eb;
+    padding: 100px 300px;
+}
+
+.quote-text {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.attribution {
+    text-align: right;
+    font-weight: 900;
+    font-size: 24px;
+}
+
+.sign-up-box {
+    background-color: #3882f6;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 48px;
+    padding: 48px;
+    margin: 90px 300px;
+    border-radius: 16px;
+}
+
+.sign-up-text {
+    color: #E5E7EB;
+}
+
+.sign-up-box-button {
+    background-color: #3882f6;
+    color: #f9faf8;
+    border: solid #f9faf8;
+    padding: 8px 32px;
+    border-radius: 12px;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+.footer {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    text-align: center;
+    padding: 48px;
 }
